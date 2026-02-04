@@ -1,20 +1,47 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🗣️ Multilingual Chatbot for Maharashtra Government Scheme Eligibility
 
-# Run and deploy your AI Studio app
+A **multilingual AI-powered chatbot** designed to help citizens of Maharashtra easily check their **eligibility for government schemes** and get accurate, user-friendly information in multiple languages.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/drive/1AGBJx_qSvUZ2httOwPgCEm9W_GbdN7oO
+## 🚀 Project Overview
 
-## Run Locally
+Many citizens face difficulty understanding government schemes due to language barriers and complex eligibility rules.  
+This project solves that problem by providing:
 
-**Prerequisites:**  Node.js
+- 💬 A conversational chatbot interface  
+- 🌐 Support for multiple languages  
+- 🏛️ Scheme-specific eligibility guidance  
+- 🤖 AI-based responses for citizen queries  
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## ✨ Features
+
+- ✅ Multilingual support (English, Marathi, Hindi, etc.)
+- ✅ Eligibility checking for Maharashtra Government schemes
+- ✅ Natural language interaction
+- ✅ User-friendly chatbot UI
+- ✅ Scalable and modular architecture
+
+---
+
+## 🛠️ Tech Stack
+
+**Frontend**
+- React + TypeScript
+- Vite
+- HTML, CSS
+
+**Backend / AI**
+- Gemini API (Google Generative AI)
+- Custom eligibility logic
+
+**Tools**
+- Git & GitHub
+- Node.js & npm
+
+# Install dependencies
+npm install
+# Run the project
+npm run devgit status
