@@ -1,0 +1,9 @@
+
+{
+  "name": "Copy of Maha-Sarkari Seva Chatbot",
+  "description": "A multilingual AI assistant for Maharashtra citizens to discover government schemes tailored to their profile (Farmers, Students, Women, etc.) with real-time eligibility checks.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
